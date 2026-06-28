@@ -10,7 +10,8 @@ This project was developed and submitted as the **Final Project for the AI & Mac
 
 ## 📸 Project Preview
 
-<img width="1318" height="707" alt="ss" src="https://github.com/user-attachments/assets/0d3f1a5e-9d8e-4f80-bbf8-1bf27a2b9b24" />
+<img width="1318" height="707" alt="ss" src="https://github.com/user-attachments/assets/94e93eb5-78cb-4cbc-b579-895d012ab331" />
+
 
 
 ---
